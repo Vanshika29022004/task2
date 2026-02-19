@@ -5,7 +5,6 @@ const path = require('path');
 
 const notesFile = path.join(__dirname, 'notes.txt');
 
-// ensure notes file exists
 if (!fs.existsSync(notesFile)) {
   fs.writeFileSync(notesFile, '');
 }
